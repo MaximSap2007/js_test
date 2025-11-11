@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+header
+{
+    display: block;
+}
+body
+{
+    width: "100%";
+    background: rgb(237, 214, 190);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    font-family: "Lexend Deca", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 20px;
+    font-style: normal;
+}
+.text
+{
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color: black;
+}
+main
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+.product-card
+{
+    background: white;
+    border:" 1px solid #ddd";
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    margin: 20px;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+.product-card2
+{
+    background: white;
+    border:" 1px solid #ddd";
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    margin: 20px;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+.about-us
+{
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    margin: 20px;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+ul
+{
+    list-style-type: none; /* Remove default bullets */
+    padding: 0; /* Remove default padding */
+}
+.link 
+{
+    display: inline-block; /* allow width/height control */
+    text-decoration: none;
+}
+
+/* Order page styles */
+.order-form-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    text-align: left;
+}
+.order-form-container h1,
+.order-form-container p { text-align: center; }
+
+.order-form fieldset {
+    border: 1px solid #e6e6e6;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+.order-form label { display:block; margin-bottom:6px; font-weight:600; }
+.order-form input[type="text"],
+.order-form input[type="email"],
+.order-form input[type="tel"],
+.order-form input[type="number"],
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+.submit-button {
+    display: inline-block;
+    background: #c59a45;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+}
+.contact-info-block { margin-top: 18px; background:#fafafa; padding:16px; border-radius:8px; }
+
+@media (max-width: 600px) {
+    .order-form-container { padding: 16px; margin: 12px; }
+}
+
+/* Product manager styles (from byItem.html) */
+:root{--accent:#c59a45;--muted:#666;--bg:#f5efe7}
+*{box-sizing:border-box}
+body{background:var(--bg);color:#222}
+.app-header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;background:#2b2b2b;color:#fff}
+.app-header .title{font-size:20px;font-weight:700}
+.app-header .controls{display:flex;gap:12px;align-items:center}
+.btn{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer;font-weight:600}
+.btn.secondary{background:#fff;color:#333;border:1px solid #ddd}
+.container{max-width:1100px;margin:22px auto;padding:0 16px}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.toolbar .search{flex:1;min-width:200px}
+input,select,textarea{font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border-radius:10px;padding:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06);display:flex;flex-direction:column}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.card h3{margin:8px 0 6px;font-size:18px}
+.card p.desc{flex:1;color:var(--muted);font-size:14px;margin:0 0 8px}
+.price{font-weight:800;color:#111}
+.old{color:#999;text-decoration:line-through;font-weight:600;margin-left:8px;font-size:13px}
+.card .actions{display:flex;gap:8px;margin-top:10px}
+.chip{background:#eee;padding:6px 8px;border-radius:999px;font-size:13px;color:#333}
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);display:none;align-items:center;justify-content:center;padding:20px}
+.modal{background:#fff;width:100%;max-width:760px;border-radius:10px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,0.3)}
+.modal h2{margin:0 0 12px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:13px;margin-bottom:6px}
+.field{margin-bottom:10px}
+.modal .actions{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
+input[type=number]{appearance:none;-moz-appearance:textfield}
+input::-webkit-outer-spin-button,input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.error{color:#b00020;font-size:13px}
+@media (max-width:720px){.form-grid{grid-template-columns:1fr}.card img{height:180px}}
+

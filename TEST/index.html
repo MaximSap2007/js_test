@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Basic HTML Page</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a onclick = "nav_burger_event()"class ="linkBurger">&#9776;</a>
+            <a href="index.html" class="link">🏠</a>
+            <a href="buyItem.html" class="link">👕</a>
+            <a href="order.html" class="link">🛒</a>
+            <a href="order.html" class="link">👤</a>
+        </nav>
+    </header>
+    <main>
+         <h1 class = "text">Відкрийте Свій Стиль: <br> Нова Колекція Вже Тут!</h1>
+        
+        <p class = "text">
+            Ласкаво просимо у світ, де мода зустрічається з комфортом. У нашому магазині ви знайдете ідеальний одяг для будь-якої події – від затишних светрів до елегантних вечірніх суконь. Ми зосереджені на якості, дизайні та доступності.
+        </p>
+        
+        <section class="featured-products">
+            <h2>🔥 Найкращі Пропозиції Тижня</h2>
+            
+            <div class="product-card">
+                <img id = "img" src="photos\shirt.png" alt="Лляні сорочки" style = "width:75%">
+                <h3>Ексклюзивний Літній Льон</h3>
+                <p>Легкі лляні сорочки, які ідеально підходять для спекотного сезону. Дихаючі матеріали та природні кольори.</p>
+                <a href="order.html" class="link_text">Замовити</a>
+            </div>
+            
+            <div class="product-card2">
+                <img id = "img" src="photos\jeans.png" alt="Джинси Premium Fit">
+                <h3>Джинси Premium Fit</h3>
+                <p>Ідеальна посадка та неперевершена довговічність. Класичні та сучасні моделі, які пасують саме вам.</p>
+                <a href="order.html" class="link_text">Замовити</a>
+            </div>
+        </section>
+
+        <section class="about-us">
+            <h2>Чому обирають нас?</h2>
+            <ul>
+                <li>✨ **Якість:** Тільки перевірені та екологічні матеріали.</li>
+                <li>🚚 **Доставка:** Швидка доставка по всій країні.</li>
+                <li>🔄 **Повернення:** Легкий обмін та повернення протягом 30 днів.</li>
+            </ul>
+        </section>
+    </main>
+<script src = "index.js"></script>
+</body>
+</html>

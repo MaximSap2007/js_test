@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products Manager</title>
+  
+  
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="title">Products Manager</div>
+    <div class="controls">
+      <nav>
+             <a href="index.html" class="link">🏠</a>
+             <a href="buyItem.html" class="link">👕</a>
+             <a href="order.html" class="link">🛒</a>
+             <a href="order.html" class="link">👤</a>
+        </nav>
+      <button id="createBtn" class="btn">Create Product</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <input id="searchInput" class="search" type="search" placeholder="Search by title or description..." />
+      <select id="categoryFilter">
+        <option value="">All categories</option>
+      </select>
+      <select id="sortSelect">
+        <option value="">Sort (default)</option>
+        <option value="price-asc">Price ↑</option>
+        <option value="price-desc">Price ↓</option>
+        <option value="date-desc">Newest first</option>
+        <option value="date-asc">Oldest first</option>
+      </select>
+      <button id="clearFilters" class="btn secondary">Clear</button>
+    </section>
+    
+    <section>
+      <div id="form">
+
+      </div>
+    </section>
+    <section id="productsRoot" class="grid" aria-live="polite">
+     
+
+    </section>
+  </main>
+
+  <script src = "index.js"></script>
+  <script src = "buyItem.js"></script>
+  
+</body>
+</html>
